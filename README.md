@@ -1,5 +1,5 @@
 # Ex09 Event Registration Web Application
-## Date:
+## Date:20-12-2026
 
 ## AIM:
 To design, develop and deploy a web application for event registration.
@@ -33,9 +33,51 @@ Publish the website in the given URL.
 Figma
 
 ## CODE:
+```
 
+    <!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="globals.css">
+<link rel="stylesheet" href="styleguide.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="iphone-pro-max" ><div class="text-wrapper" >SAVEETHA ENGINEERING COLLEGE</div>
+<img class="element" src="img/8fecb241-aaa2-47cc-a845-8cbd79c058da-1.png" /></div>
+</body>
+</html>
+
+@import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
+* {
+  -webkit-font-smoothing: antialiased;
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0px;
+  min-height: 100%;
+}
+/* a blue color as a generic focus style */
+button:focus-visible {
+  outline: 2px solid #4a90e2 !important;
+  outline: -webkit-focus-ring-color auto 5px !important;
+}
+a {
+  text-decoration: none;
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Inter-Bold", "weight": "700", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Inter-Bold";
+  src: local("Inter-Bold");
+}
+```
 
 ## OUTPUT:
+<img width="1920" height="1080" alt="Screenshot 2026-12-22 212748" src="https://github.com/user-attachments/assets/93229afd-7684-42ee-86ce-76a66dc5e715" />
 
 
 ## RESULT:
